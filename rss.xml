@@ -11,8 +11,17 @@
  		<width>150</width>
  		<height>150</height>
 	</image>
-	<pubdate>Mon, 30, Nov, 2026, 15:13:51 GMT</pubdate>
+	<pubdate>Fri, 11, Dec, 2026, 14:53:01 GMT</pubdate>
 	<copyright>Copyright 2026, [object][group]</copyright>
+		<item>
+			<pubdate>Fri, 11, Dec, 2026, 14:53:01 GMT</pubdate>
+			<title>Notes for December  2026</title>
+			<link>https://objectgroup.uk/2026/12</link>
+			<description>To round off the year here is a Christmas radio phone-in from 2018 - a year where I seem to have written a lot of sketches and this is one of them.</description>
+			<author>lisa@objectgroup.uk</author>
+			<source>https://objectgroup.uk/rss.xml</source>
+			<category>comedy sketch christmas phone-in</category>
+		</item>
 		<item>
 			<pubdate>Mon, 30, Nov, 2026, 15:13:51 GMT</pubdate>
 			<title>Notes for November  2026</title>
@@ -138,15 +147,6 @@
 			<author>lisa@objectgroup.uk</author>
 			<source>https://objectgroup.uk/rss.xml</source>
 			<category>background drawing Milt Gross Codex Aureus of Lorsch Saint-Sever Beatus The Adventures of Stilton</category>
-		</item>
-		<item>
-			<pubdate>Mon, 01, Sep, 2025, 12:30:0 GMT</pubdate>
-			<title>Notes for September  2025</title>
-			<link>https://objectgroup.uk/2025/9</link>
-			<description>After drawing some characters it isn't obvious what they are going feel like to draw over and over so character sheets where you can try the character out from different angles and are perfect to familiarise yourself but there is jeopardy as you can fall in or out of love with drawing a character.</description>
-			<author>lisa@objectgroup.uk</author>
-			<source>https://objectgroup.uk/rss.xml</source>
-			<category>the adventures of stilton character sheets</category>
 		</item>
 </channel>
 </rss>
